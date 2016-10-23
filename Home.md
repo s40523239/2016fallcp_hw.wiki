@@ -1,4 +1,5 @@
 W1、W2：
+
 機械設計工程課程倉儲 https://github.com/mdecourse
 
 創造力=自學能力(英文+知識)+程式能力(邏輯+數學)+想像力(勇於挑戰)
@@ -14,6 +15,7 @@ Fork 到機械設計課程倉儲
 建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
 W3：
+
 課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
 
 
