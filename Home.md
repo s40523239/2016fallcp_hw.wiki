@@ -13,6 +13,9 @@ Fork 到機械設計課程倉儲
 
 建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
+W3：
+課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+
 
 
    
