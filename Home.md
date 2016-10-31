@@ -14,6 +14,12 @@ Fork 到機械設計課程倉儲
 
 建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
+試著研究html=>
+
+html img =>圖片
+
+html a href=>連結
+
 W3：
 
 課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
@@ -30,6 +36,20 @@ W3：
 W4：
 
 網路太慢?==>瀏覽器=>設定=>顯示進階設定=>變更proxy設定=>LAN設定=>proxy伺服器打勾=>位址：proxy.mde.tw，連接埠：3128
+
+W5：
+
+國慶日放假
+
+W6：
+
+開mini2016fall=>start.bat=>git clone + 網址= 把網址上的東西載下來到近端(電腦裡)
+
+git branch=分支
+
+cd+名稱=更換目錄
+
+mkdir+名稱=建立子目錄
 
 
 
