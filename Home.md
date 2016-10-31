@@ -96,6 +96,9 @@ for m in sline:
 
     result_g.append(m)
 
+print(result_g)
+
+registered = data.splitlines()[:-1]
 
 
 
