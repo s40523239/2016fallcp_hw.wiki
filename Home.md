@@ -28,6 +28,7 @@ W3：
 教學影片網址：https://vimeo.com/user24079973
 
 W4：
+
 網路太慢?==>瀏覽器=>設定=>顯示進階設定=>變更proxy設定=>LAN設定=>proxy伺服器打勾=>位址：proxy.mde.tw，連接埠：3128
 
 
