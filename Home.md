@@ -35,6 +35,8 @@ W3：
 
 Brython Server(伺服器上可以測試程式)(http://8888.kmol.info/)
 
+程式庫：https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+
 W4：
 
 網路太慢?==>瀏覽器=>設定=>顯示進階設定=>變更proxy設定=>LAN設定=>proxy伺服器打勾=>位址：proxy.mde.tw，連接埠：3128
