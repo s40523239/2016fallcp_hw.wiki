@@ -14,7 +14,7 @@ Fork 到機械設計課程倉儲
 
 建立個人網頁，以"s"+學號.github.io：https://s40523239.github.io/
 
-試著研究html=>
+試著研究html
 
 html img =>圖片
 
