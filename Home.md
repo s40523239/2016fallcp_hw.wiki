@@ -23,6 +23,7 @@ W3：
 程式學習順序：Python3==>javascript==>C==>C++==>java
 利用"ShareX"錄下練習影片，並上傳至Vimeo或youtube
 錄影工具教學網址：http://chiamingyen.github.io/kmolab/blog/dian-nao-cao-zuo-liu-cheng-lu-ying-gong-ju.html
+
 教學影片網址：https://vimeo.com/user24079973
 
 
