@@ -35,7 +35,7 @@ W3：
 
 Brython Server(伺服器上可以測試程式)(http://8888.kmol.info/)
 
-程式庫：https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
+Python3程式庫：https://github.com/mdecourse/2016fallcp/blob/master/Python3Programs.txt
 
 W4：
 
