@@ -100,6 +100,10 @@ print(result_g)
 
 registered = data.splitlines()[:-1]
 
+W10：
+
+Leo Editor功用:一種用Python寫的程式編輯器，可用樹狀架構處理資料(樹狀架構:可以有從屬的功用，分門別列)
+
 
 
 
